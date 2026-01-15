@@ -1,0 +1,79 @@
+/* HeroSection.css - Styles for the HeroSection component */
+/* All styles are scoped under .hero-wrapper */
+
+/* =============================================================================
+   HERO WRAPPER - Main container
+   ============================================================================= */
+
+.hero-wrapper {
+  /* Center text alignment */
+  text-align: center;
+  /* Bottom margin for spacing */
+  margin-bottom: 32px;
+  /* Top padding */
+  padding-top: 16px;
+}
+
+/* =============================================================================
+   HERO TITLE
+   ============================================================================= */
+
+.hero-wrapper .hero-title {
+  /* Bottom margin */
+  margin-bottom: 12px !important;
+  /* Custom font family */
+  font-family: 'Sora', sans-serif;
+  /* Dark text color */
+  color: #1a1a2e !important;
+  /* Font weight */
+  font-weight: 700 !important;
+  /* Font size */
+  font-size: 32px !important;
+}
+
+/* =============================================================================
+   HERO DESCRIPTION
+   ============================================================================= */
+
+.hero-wrapper .hero-description {
+  /* Larger font size */
+  font-size: 16px;
+  /* Secondary text color */
+  color: #666666;
+  /* Maximum width for readability */
+  max-width: 600px;
+  /* Center the paragraph */
+  margin: 0 auto;
+  /* Line height for readability */
+  line-height: 1.6;
+}
+
+/* =============================================================================
+   RESPONSIVE STYLES
+   ============================================================================= */
+
+/* Tablet and below */
+@media (max-width: 768px) {
+  .hero-wrapper .hero-title {
+    /* Smaller title on mobile */
+    font-size: 26px !important;
+  }
+
+  .hero-wrapper .hero-description {
+    /* Smaller description on mobile */
+    font-size: 14px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .hero-wrapper {
+    /* Reduce margin on mobile */
+    margin-bottom: 24px;
+  }
+
+  .hero-wrapper .hero-title {
+    /* Even smaller title on small mobile */
+    font-size: 22px !important;
+  }
+}

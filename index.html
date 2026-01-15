@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<!-- 
+  index.html - Main HTML entry point for the application
+  Vite uses this file as the entry point and injects the built JS/CSS
+-->
+<html lang="en">
+  <head>
+    <!-- Character encoding for proper text rendering -->
+    <meta charset="UTF-8" />
+    
+    <!-- Favicon for browser tab icon -->
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    
+    <!-- Responsive viewport configuration for mobile devices -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- Page title shown in browser tab -->
+    <title>AI Test Case & QA Helper</title>
+    
+    <!-- SEO meta description -->
+    <meta name="description" content="AI-powered tool to generate test cases, edge cases, and Cypress test outlines from feature descriptions" />
+    
+    <!-- Preconnect to Google Fonts for faster loading -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Import beautiful fonts for professional UI -->
+    <!-- DM Sans: Modern, geometric sans-serif for body text -->
+    <!-- Sora: Distinctive, contemporary font for headings -->
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Sora:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <!-- Root element where React app will be mounted -->
+    <!-- React takes control of this div and renders the entire app inside it -->
+    <div id="root"></div>
+    
+    <!-- 
+      Vite entry point script
+      type="module" enables ES modules for tree-shaking and modern JS features
+      Vite transforms this during build to optimized bundles
+    -->
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

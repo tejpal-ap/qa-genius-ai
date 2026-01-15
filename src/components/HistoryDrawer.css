@@ -1,0 +1,182 @@
+/* HistoryDrawer.css - Styles for the HistoryDrawer component */
+/* All styles are scoped under .history-drawer-wrapper */
+
+/* =============================================================================
+   HISTORY DRAWER WRAPPER
+   ============================================================================= */
+
+.history-drawer-wrapper .ant-drawer-body {
+  /* Remove default padding */
+  padding: 0;
+}
+
+/* =============================================================================
+   HISTORY DRAWER TITLE
+   ============================================================================= */
+
+.history-drawer-title {
+  /* Font size */
+  font-size: 16px;
+  /* Font weight */
+  font-weight: 600;
+  /* Text color */
+  color: #1a1a2e;
+}
+
+/* =============================================================================
+   CLEAR ALL BUTTON
+   ============================================================================= */
+
+.history-drawer-clear-btn {
+  /* Font size */
+  font-size: 13px;
+}
+
+/* =============================================================================
+   EMPTY STATE
+   ============================================================================= */
+
+.history-drawer-empty {
+  /* Top margin */
+  margin-top: 60px;
+  /* Padding */
+  padding: 24px;
+  /* Center text */
+  text-align: center;
+}
+
+.history-drawer-empty-title {
+  /* Bottom margin */
+  margin-bottom: 4px;
+  /* Font weight */
+  font-weight: 500;
+}
+
+.history-drawer-empty-text {
+  /* Secondary text color */
+  color: #888888;
+  /* Font size */
+  font-size: 13px;
+}
+
+/* =============================================================================
+   HISTORY LIST
+   ============================================================================= */
+
+.history-drawer-list {
+  /* Padding */
+  padding: 12px;
+}
+
+/* =============================================================================
+   HISTORY ITEM
+   ============================================================================= */
+
+.history-drawer-item {
+  /* Padding */
+  padding: 12px 16px !important;
+  /* Bottom margin */
+  margin-bottom: 12px;
+  /* Background color */
+  background-color: #fafafa;
+  /* Rounded corners */
+  border-radius: 8px;
+  /* Border */
+  border: 1px solid #f0f0f0 !important;
+  /* Cursor pointer */
+  cursor: pointer;
+  /* Smooth transition */
+  transition: all 0.2s ease;
+}
+
+/* Hover state */
+.history-drawer-item:hover {
+  /* Highlight background */
+  background-color: #f0f5ff !important;
+  /* Primary border */
+  border-color: #667eea !important;
+}
+
+/* =============================================================================
+   HISTORY ITEM CONTENT
+   ============================================================================= */
+
+.history-drawer-item-title {
+  /* Font size */
+  font-size: 14px;
+  /* Text color */
+  color: #1a1a2e;
+}
+
+.history-drawer-item-meta {
+  /* Full width */
+  width: 100%;
+}
+
+.history-drawer-item-time {
+  /* Secondary color */
+  color: #888888;
+  /* Font size */
+  font-size: 12px;
+}
+
+.history-drawer-item-icon {
+  /* Right margin */
+  margin-right: 4px;
+}
+
+.history-drawer-item-tags {
+  /* Wrap tags */
+  flex-wrap: wrap;
+}
+
+.history-drawer-tag {
+  /* Font size */
+  font-size: 11px !important;
+  /* Padding */
+  padding: 0 6px !important;
+  /* Line height */
+  line-height: 18px !important;
+  /* Margin */
+  margin: 2px 4px 2px 0 !important;
+}
+
+.history-drawer-item-total {
+  /* Secondary color */
+  color: #888888;
+  /* Font size */
+  font-size: 11px;
+}
+
+/* =============================================================================
+   DELETE BUTTON
+   ============================================================================= */
+
+.history-drawer-delete-btn {
+  /* Opacity for subtlety */
+  opacity: 0.6;
+  /* Transition */
+  transition: opacity 0.2s ease;
+}
+
+.history-drawer-delete-btn:hover {
+  /* Full opacity on hover */
+  opacity: 1;
+}
+
+/* =============================================================================
+   RESPONSIVE STYLES
+   ============================================================================= */
+
+/* Mobile */
+@media (max-width: 480px) {
+  .history-drawer-wrapper .ant-drawer-content-wrapper {
+    /* Full width on mobile */
+    width: 100% !important;
+  }
+
+  .history-drawer-item {
+    /* Reduce padding on mobile */
+    padding: 10px 12px !important;
+  }
+}

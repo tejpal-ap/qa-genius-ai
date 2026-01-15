@@ -1,0 +1,55 @@
+/* ResultsInfo.css - Styles for the ResultsInfo component */
+/* All styles are scoped under .results-info-wrapper */
+
+/* =============================================================================
+   RESULTS INFO WRAPPER
+   ============================================================================= */
+
+.results-info-wrapper {
+  /* Full width */
+  width: 100%;
+  /* Bottom margin for spacing */
+  margin-bottom: 16px;
+}
+
+/* =============================================================================
+   RESULTS INFO ALERT
+   ============================================================================= */
+
+.results-info-wrapper .results-info-alert {
+  /* Rounded corners */
+  border-radius: 8px;
+  /* Custom background color */
+  background-color: #e6f4ff;
+  /* Custom border color */
+  border-color: #91caff;
+}
+
+/* =============================================================================
+   RESULTS INFO TEXT
+   ============================================================================= */
+
+.results-info-wrapper .results-info-text {
+  /* Text color */
+  color: #0958d9;
+  /* Font size */
+  font-size: 14px;
+}
+
+/* =============================================================================
+   ANIMATION
+   ============================================================================= */
+
+.results-info-wrapper .results-info-alert {
+  /* Fade in animation */
+  animation: resultsInfoFadeIn 0.3s ease-out;
+}
+
+@keyframes resultsInfoFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}

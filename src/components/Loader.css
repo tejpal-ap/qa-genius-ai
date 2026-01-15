@@ -1,0 +1,105 @@
+/* Loader.css - Styles for the Loader component */
+/* All styles are scoped under .loader-wrapper */
+
+/* =============================================================================
+   LOADER WRAPPER - Full screen overlay
+   ============================================================================= */
+
+.loader-wrapper {
+  /* Fixed positioning to cover viewport */
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  /* Semi-transparent dark overlay */
+  background-color: rgba(0, 0, 0, 0.45);
+  /* Ensure loader appears above other content */
+  z-index: 1000;
+  /* Fade in animation */
+  animation: loaderFadeIn 0.2s ease-out;
+}
+
+/* =============================================================================
+   LOADER CONTAINER - Centering wrapper
+   ============================================================================= */
+
+.loader-wrapper .loader-container {
+  /* Full size */
+  width: 100%;
+  height: 100%;
+  /* Flexbox for centering */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* =============================================================================
+   LOADER SPIN COMPONENT
+   ============================================================================= */
+
+.loader-wrapper .loader-spin {
+  /* Center content */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Spinner icon */
+.loader-wrapper .loader-icon {
+  /* Large icon size */
+  font-size: 48px;
+  /* White color for visibility */
+  color: #ffffff;
+}
+
+/* Loading message text */
+.loader-wrapper .loader-spin .ant-spin-text {
+  /* White text */
+  color: #ffffff;
+  /* Font size */
+  font-size: 16px;
+  /* Top margin */
+  margin-top: 16px;
+  /* Font weight */
+  font-weight: 500;
+}
+
+/* Content placeholder for tip display */
+.loader-wrapper .loader-content {
+  /* Fixed size for spin tip to display */
+  width: 200px;
+  height: 100px;
+}
+
+/* =============================================================================
+   ANIMATION
+   ============================================================================= */
+
+@keyframes loaderFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Spinning animation enhancement */
+.loader-wrapper .loader-icon {
+  /* Add subtle pulse effect */
+  animation: loaderPulse 1.5s ease-in-out infinite;
+}
+
+@keyframes loaderPulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.05);
+    opacity: 0.8;
+  }
+}

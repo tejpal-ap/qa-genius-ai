@@ -1,26 +1,65 @@
 {
+  // TypeScript compiler configuration
+  // This ensures strict type checking and modern JavaScript output
   "compilerOptions": {
-    "target": "es5",
-    "lib": [
-      "dom",
-      "dom.iterable",
-      "esnext"
-    ],
-    "allowJs": true,
+    // Target ES2020 for modern JavaScript features (optional chaining, nullish coalescing)
+    "target": "ES2020",
+    
+    // Use Bundler module resolution for Vite compatibility
+    "useDefineForClassFields": true,
+    
+    // Include necessary libraries for DOM manipulation and modern JS
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    
+    // Use ESNext module system for tree-shaking and code splitting
+    "module": "ESNext",
+    
+    // Skip type checking of declaration files for faster compilation
     "skipLibCheck": true,
-    "esModuleInterop": true,
-    "allowSyntheticDefaultImports": true,
-    "strict": true,
-    "forceConsistentCasingInFileNames": true,
-    "noFallthroughCasesInSwitch": true,
-    "module": "esnext",
-    "moduleResolution": "node",
+
+    // Bundler mode for optimal Vite integration
+    "moduleResolution": "bundler",
+    
+    // Allow importing TypeScript files without extensions
+    "allowImportingTsExtensions": true,
+    
+    // Required when allowImportingTsExtensions is true
     "resolveJsonModule": true,
+    
+    // Treat each file as a separate module (required for Vite)
     "isolatedModules": true,
+    
+    // Don't emit JavaScript files (Vite handles this)
     "noEmit": true,
-    "jsx": "react-jsx"
+    
+    // Use React's JSX transform (no need for React import in every file)
+    "jsx": "react-jsx",
+
+    // STRICT MODE - Essential for production quality TypeScript
+    // These settings catch common errors at compile time
+    "strict": true,
+    
+    // Catch unused local variables
+    "noUnusedLocals": true,
+    
+    // Catch unused function parameters
+    "noUnusedParameters": true,
+    
+    // Error on implicit fallthrough in switch statements
+    "noFallthroughCasesInSwitch": true,
+    
+    // Base URL for absolute imports
+    "baseUrl": ".",
+    
+    // Path aliases for cleaner imports
+    "paths": {
+      "@/*": ["src/*"]
+    }
   },
-  "include": [
-    "src"
-  ]
+  
+  // Include all TypeScript files in src directory
+  "include": ["src"],
+  
+  // Reference the Node-specific config for build tooling
+  "references": [{ "path": "./tsconfig.node.json" }]
 }

@@ -1,0 +1,15 @@
+{
+  // TypeScript configuration for Node.js files (vite.config.ts)
+  // Separate from main config to allow different settings for build tools
+  "compilerOptions": {
+    // Use ESNext for build tools
+    "composite": true,
+    "skipLibCheck": true,
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "allowSyntheticDefaultImports": true,
+    "strict": true
+  },
+  // Only include Vite config file
+  "include": ["vite.config.ts"]
+}
