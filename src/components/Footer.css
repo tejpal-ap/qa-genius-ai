@@ -1,0 +1,114 @@
+/* Footer.css - Styles for the Footer component */
+/* All styles are scoped under .footer-wrapper */
+
+/* =============================================================================
+   FOOTER WRAPPER - Main container
+   ============================================================================= */
+
+.footer-wrapper {
+  /* Dark background color */
+  background: #1a1a2e;
+  /* Vertical and horizontal padding */
+  padding: 20px 24px;
+  /* Center text alignment */
+  text-align: center;
+}
+
+/* =============================================================================
+   FOOTER CONTAINER - Content wrapper
+   ============================================================================= */
+
+.footer-wrapper .footer-container {
+  /* Flexbox for layout */
+  display: flex;
+  /* Column direction for stacking */
+  flex-direction: column;
+  /* Center items */
+  align-items: center;
+  /* Gap between elements */
+  gap: 8px;
+  /* Maximum width */
+  max-width: 1400px;
+  /* Center container */
+  margin: 0 auto;
+}
+
+/* =============================================================================
+   FOOTER TEXT STYLES
+   ============================================================================= */
+
+.footer-wrapper .footer-copyright {
+  /* Light gray text color */
+  color: #888888;
+  /* Standard font size */
+  font-size: 14px;
+}
+
+.footer-wrapper .footer-powered-by {
+  /* Dimmer text color */
+  color: #666666;
+  /* Smaller font size */
+  font-size: 12px;
+}
+
+.footer-wrapper .footer-separator {
+  /* Dimmer text color */
+  color: #666666;
+  /* Smaller font size */
+  font-size: 12px;
+}
+
+/* =============================================================================
+   FOOTER LINKS
+   ============================================================================= */
+
+.footer-wrapper .footer-links {
+  /* Flex display for alignment */
+  display: flex;
+  /* Center items */
+  align-items: center;
+  /* Wrap on small screens */
+  flex-wrap: wrap;
+  /* Center content */
+  justify-content: center;
+}
+
+.footer-wrapper .footer-github-link {
+  /* Light gray text color */
+  color: #888888;
+  /* Smaller font size */
+  font-size: 12px;
+  /* Remove underline */
+  text-decoration: none;
+  /* Flex for icon alignment */
+  display: flex;
+  /* Center items */
+  align-items: center;
+  /* Gap between icon and text */
+  gap: 6px;
+  /* Smooth transition */
+  transition: color 0.2s ease;
+}
+
+/* Hover state for GitHub link */
+.footer-wrapper .footer-github-link:hover {
+  /* Brighter color on hover */
+  color: #ffffff;
+}
+
+/* =============================================================================
+   RESPONSIVE STYLES
+   ============================================================================= */
+
+/* Mobile */
+@media (max-width: 480px) {
+  .footer-wrapper {
+    /* Reduce padding on mobile */
+    padding: 16px;
+  }
+
+  .footer-wrapper .footer-links {
+    /* Smaller gap on mobile */
+    gap: 8px;
+  }
+}

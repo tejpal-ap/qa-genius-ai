@@ -1,0 +1,182 @@
+/* FeatureForm.css - Styles for the FeatureForm component */
+/* All styles are scoped under .feature-form-wrapper */
+
+/* =============================================================================
+   FEATURE FORM WRAPPER - Main container
+   ============================================================================= */
+
+.feature-form-wrapper {
+  /* Full width */
+  width: 100%;
+  /* Full height for sticky positioning */
+  height: fit-content;
+}
+
+/* =============================================================================
+   FEATURE FORM CARD
+   ============================================================================= */
+
+.feature-form-wrapper .feature-form-card {
+  /* Rounded corners for modern look */
+  border-radius: 12px;
+  /* Subtle shadow for depth */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  /* White background */
+  background-color: #ffffff;
+  /* Remove border */
+  border: none;
+  /* Sticky positioning for side-by-side layout */
+  position: sticky;
+  /* Offset from top */
+  top: 88px;
+}
+
+/* =============================================================================
+   FEATURE FORM TITLE
+   ============================================================================= */
+
+.feature-form-wrapper .feature-form-title {
+  /* Small bottom margin */
+  margin-bottom: 8px !important;
+  /* Dark color for readability */
+  color: #1a1a2e !important;
+  /* Font weight */
+  font-weight: 600 !important;
+}
+
+/* =============================================================================
+   FEATURE FORM DESCRIPTION
+   ============================================================================= */
+
+.feature-form-wrapper .feature-form-description {
+  /* Secondary text color */
+  color: #666666;
+  /* Bottom margin before form */
+  margin-bottom: 24px;
+  /* Font size */
+  font-size: 14px;
+  /* Line height for readability */
+  line-height: 1.5;
+}
+
+/* =============================================================================
+   FEATURE FORM STYLES
+   ============================================================================= */
+
+.feature-form-wrapper .feature-form {
+  /* No additional styles needed */
+}
+
+/* Form label styling */
+.feature-form-wrapper .feature-form .ant-form-item-label > label {
+  /* Label font weight */
+  font-weight: 500;
+  /* Label color */
+  color: #1a1a2e;
+}
+
+/* =============================================================================
+   FEATURE FORM TEXTAREA
+   ============================================================================= */
+
+.feature-form-wrapper .feature-form-textarea {
+  /* Readable font size */
+  font-size: 14px;
+  /* Comfortable line spacing */
+  line-height: 1.6;
+  /* Rounded corners */
+  border-radius: 8px;
+  /* Resize vertically only */
+  resize: vertical;
+}
+
+/* Textarea focus state */
+.feature-form-wrapper .feature-form-textarea:focus {
+  /* Primary border color on focus */
+  border-color: #667eea;
+  /* Box shadow for focus indication */
+  box-shadow: 0 0 0 2px rgba(102, 126, 234, 0.2);
+}
+
+/* Textarea placeholder styling */
+.feature-form-wrapper .feature-form-textarea::placeholder {
+  /* Lighter placeholder color */
+  color: #999999;
+}
+
+/* Character count styling */
+.feature-form-wrapper .ant-input-textarea-show-count::after {
+  /* Style for character count */
+  color: #999999;
+  font-size: 12px;
+}
+
+/* =============================================================================
+   FEATURE FORM SUBMIT BUTTON
+   ============================================================================= */
+
+.feature-form-wrapper .feature-form-submit {
+  /* Remove bottom margin */
+  margin-bottom: 0;
+}
+
+.feature-form-wrapper .feature-form-button {
+  /* Rounded corners */
+  border-radius: 8px;
+  /* Taller button */
+  height: 48px;
+  /* Wider padding */
+  padding-left: 32px;
+  padding-right: 32px;
+  /* Bold text */
+  font-weight: 600;
+  /* Primary gradient background */
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  /* Remove default border */
+  border: none;
+  /* Smooth transition */
+  transition: all 0.2s ease;
+}
+
+/* Button hover state */
+.feature-form-wrapper .feature-form-button:hover {
+  /* Slightly brighter on hover */
+  background: linear-gradient(135deg, #5a6fd8 0%, #6b4190 100%) !important;
+  /* Lift effect */
+  transform: translateY(-1px);
+  /* Enhanced shadow */
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+/* Button active/pressed state */
+.feature-form-wrapper .feature-form-button:active {
+  /* Reset transform */
+  transform: translateY(0);
+}
+
+/* Button loading state */
+.feature-form-wrapper .feature-form-button.ant-btn-loading {
+  /* Slightly dimmer when loading */
+  opacity: 0.8;
+}
+
+/* =============================================================================
+   RESPONSIVE STYLES
+   ============================================================================= */
+
+/* Tablet and below */
+@media (max-width: 992px) {
+  .feature-form-wrapper .feature-form-card {
+    /* Remove sticky on smaller screens */
+    position: relative;
+    top: 0;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .feature-form-wrapper .feature-form-button {
+    /* Full width on mobile */
+    width: 100%;
+  }
+}

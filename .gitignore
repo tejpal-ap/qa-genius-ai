@@ -1,23 +1,31 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+# Dependencies - managed by npm, don't commit
+node_modules
 
-# dependencies
-/node_modules
-/.pnp
-.pnp.js
+# Build output - generated files, don't commit
+dist
+dist-ssr
 
-# testing
-/coverage
-
-# production
-/build
-
-# misc
-.DS_Store
+# Environment files - contain secrets, NEVER commit
+.env
 .env.local
-.env.development.local
-.env.test.local
-.env.production.local
+.env.*.local
+.env.production
+.env.development
+.env.test
 
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+
+# OS generated files
+.DS_Store
+*.local
+
+# Debug logs
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# TypeScript cache
+*.tsbuildinfo

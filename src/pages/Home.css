@@ -1,0 +1,6 @@
+  .home-wrapper {
+    height: 100vh;
+    .home-content {
+      padding: 10px;
+    }
+  }

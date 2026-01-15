@@ -1,0 +1,274 @@
+
+/* Empty card specific styles */
+.output-tabs-wrapper .output-tabs-empty-card {
+  /* Minimum height for empty state */
+  min-height: 300px;
+  /* Center content */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* =============================================================================
+   OUTPUT TABS TITLE
+   ============================================================================= */
+
+.output-tabs-wrapper .output-tabs-title {
+  /* Remove margin */
+  margin: 0 !important;
+  /* Text color */
+  color: #1a1a2e !important;
+  /* Font weight */
+  font-weight: 600 !important;
+}
+
+/* =============================================================================
+   OUTPUT TABS
+   ============================================================================= */
+
+.output-tabs-wrapper .output-tabs {
+  /* Adjust margin for better alignment */
+  margin-top: -8px;
+}
+
+/* Tab label styling */
+.output-tabs-wrapper .output-tab-label {
+  /* Font size */
+  font-size: 14px;
+  /* Font weight */
+  font-weight: 500;
+}
+
+/* Active tab styling */
+.output-tabs-wrapper .output-tabs .ant-tabs-tab-active .output-tab-label {
+  /* Primary color for active tab */
+  color: #667eea;
+}
+
+/* Tab card header */
+.output-tabs-wrapper .output-tabs .ant-tabs-nav {
+  /* Bottom margin */
+  margin-bottom: 16px;
+}
+
+/* =============================================================================
+   EMPTY STATE
+   ============================================================================= */
+
+.output-tabs-wrapper .output-tabs-empty {
+  /* Padding */
+  padding: 40px;
+}
+
+.output-tabs-wrapper .output-tabs-empty-title {
+  /* Bottom margin */
+  margin-bottom: 8px !important;
+  /* Text color */
+  color: #1a1a2e !important;
+}
+
+.output-tabs-wrapper .output-tabs-empty-text {
+  /* Secondary text color */
+  color: #666666;
+  /* Font size */
+  font-size: 14px;
+}
+
+/* =============================================================================
+   TEST CASE LIST STYLES
+   ============================================================================= */
+
+.test-case-list-wrapper {
+  overflow: auto;
+  max-height: 65vh
+}
+
+.test-case-list-empty {
+  /* Padding for empty state */
+  padding: 24px;
+  /* Center content */
+  text-align: center;
+}
+
+.test-case-list-header {
+  /* Flexbox for alignment */
+  display: flex;
+  /* Align to right */
+  justify-content: flex-end;
+  /* Bottom margin */
+  margin-bottom: 16px;
+}
+
+/* Copy button styling */
+.test-case-copy-btn {
+  /* Rounded corners */
+  border-radius: 6px;
+  /* Smooth transition */
+  transition: all 0.2s ease;
+}
+
+/* Copied state */
+.test-case-copy-btn.copied {
+  /* Green border for success */
+  border-color: #52c41a !important;
+  /* Green text */
+  color: #52c41a !important;
+}
+
+/* Test case list */
+.test-case-list {
+  /* Full width */
+  width: 100%;
+}
+
+/* Test case item */
+.test-case-item {
+  /* Padding */
+  padding: 12px 16px !important;
+  /* Rounded corners */
+  border-radius: 6px;
+  /* Bottom margin */
+  margin-bottom: 8px;
+  /* Border */
+  border: 1px solid #f0f0f0 !important;
+  /* Smooth transition */
+  transition: all 0.2s ease;
+}
+
+/* Even items - alternating background */
+.test-case-item.even {
+  /* Light background */
+  background-color: #fafafa;
+}
+
+/* Odd items */
+.test-case-item.odd {
+  /* White background */
+  background-color: #ffffff;
+}
+
+/* Hover state */
+.test-case-item:hover {
+  /* Highlight border */
+  border-color: #667eea !important;
+  /* Light primary background */
+  background-color: #f0f5ff !important;
+}
+
+/* Bullet point styling */
+.test-case-bullet {
+  /* Primary color */
+  color: #667eea;
+  /* Bold */
+  font-weight: bold;
+  /* Right margin */
+  margin-right: 8px;
+}
+
+/* =============================================================================
+   CYPRESS CODE STYLES
+   ============================================================================= */
+
+.cypress-code-wrapper {
+  /* Full width */
+  width: 100%;
+}
+
+.cypress-code-empty {
+  /* Padding for empty state */
+  padding: 24px;
+  /* Center content */
+  text-align: center;
+}
+
+.cypress-code-header {
+  /* Flexbox for alignment */
+  display: flex;
+  /* Align to right */
+  justify-content: flex-end;
+  /* Bottom margin */
+  margin-bottom: 16px;
+}
+
+/* Cypress copy button */
+.cypress-copy-btn {
+  /* Rounded corners */
+  border-radius: 6px;
+  /* Smooth transition */
+  transition: all 0.2s ease;
+}
+
+/* Copied state */
+.cypress-copy-btn.copied {
+  /* Green border for success */
+  border-color: #52c41a !important;
+  /* Green text */
+  color: #52c41a !important;
+}
+
+/* Code block styling */
+.cypress-code-block {
+  /* Dark background for code block */
+  background-color: #1a1a2e;
+  /* Light text color */
+  color: #e2e2e2;
+  /* Padding */
+  padding: 20px;
+  /* Rounded corners */
+  border-radius: 8px;
+  /* Enable scrolling */
+  overflow: auto;
+  /* Monospace font */
+  font-family: 'Fira Code', 'Consolas', monospace;
+  /* Font size */
+  font-size: 13px;
+  /* Line height */
+  line-height: 1.6;
+  /* Maximum height with scroll */
+  max-height: 500px;
+  /* Reset margin */
+  margin: 0;
+}
+
+/* Code element inside pre */
+.cypress-code-block code {
+  /* Reset any inherited styles */
+  background: none;
+  padding: 0;
+  border-radius: 0;
+  font-size: inherit;
+}
+
+/* =============================================================================
+   ANIMATION
+   ============================================================================= */
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =============================================================================
+   RESPONSIVE STYLES
+   ============================================================================= */
+
+/* Tablet and below */
+@media (max-width: 768px) {
+  .test-case-item {
+    /* Reduce padding on mobile */
+    padding: 10px 12px !important;
+  }
+
+  .cypress-code-block {
+    /* Smaller font on mobile */
+    font-size: 12px;
+    /* Reduce padding */
+    padding: 16px;
+  }
+}

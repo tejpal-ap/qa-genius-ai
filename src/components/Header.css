@@ -1,0 +1,8 @@
+.header-wrapper {
+  background: linear-gradient(135deg, #8596e3 0%, #9570ba 100%);
+  padding: 10px;
+  .header-logo {
+    font-size: 28px;
+    color: #ffffff;
+  }
+}
